@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T11:26:26Z",
+  "generated_at": "2026-12-18T13:26:45Z",
   "freshness_note": null,
   "summary": {
     "total": 13,
-    "healthy": 13,
-    "needs_physical_check": 0
+    "healthy": 11,
+    "needs_physical_check": 2
   },
   "hosts": [
     {
@@ -13,14 +13,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 26 minutes",
+      "uptime": "up 6 days, 8 hours, 27 minutes",
       "load_average": [
-        0.13,
-        0.03,
-        0.01
+        0.0,
+        0.0,
+        0.0
       ],
-      "temperature_c": 60.8,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 61.3,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m323",
@@ -28,44 +28,28 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 35 minutes",
+      "uptime": "up 6 days, 9 hours, 35 minutes",
       "load_average": [
-        0.08,
         0.02,
-        0.01
+        0.02,
+        0.0
       ],
       "temperature_c": 58.9,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m326",
       "role": "研修機",
-      "status": "healthy",
-      "os_version": "Debian GNU/Linux 13 (trixie)",
-      "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 42 minutes",
-      "load_average": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "temperature_c": 59.4,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "status": "needs_physical_check",
+      "note": "LAN未参加、現地確認待ち",
+      "last_seen": null
     },
     {
       "id": "m327",
       "role": "研修機",
-      "status": "healthy",
-      "os_version": "Debian GNU/Linux 13 (trixie)",
-      "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 29 minutes",
-      "load_average": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "temperature_c": 62.8,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "status": "needs_physical_check",
+      "note": "LAN未参加、現地確認待ち",
+      "last_seen": null
     },
     {
       "id": "m328",
@@ -73,14 +57,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 23 minutes",
+      "uptime": "up 6 days, 9 hours, 23 minutes",
       "load_average": [
-        0.08,
-        0.02,
-        0.01
+        0.0,
+        0.0,
+        0.0
       ],
-      "temperature_c": 53.5,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 58.9,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m332",
@@ -88,14 +72,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 16 minutes",
+      "uptime": "up 6 days, 9 hours, 17 minutes",
       "load_average": [
-        0.0,
+        0.01,
         0.0,
         0.0
       ],
-      "temperature_c": 52.5,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 56.9,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m334",
@@ -103,14 +87,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 11 minutes",
+      "uptime": "up 6 days, 9 hours, 11 minutes",
       "load_average": [
         0.0,
         0.0,
         0.0
       ],
-      "temperature_c": 51.6,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 57.9,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m336",
@@ -118,14 +102,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 7 hours, 5 minutes",
+      "uptime": "up 6 days, 9 hours, 5 minutes",
       "load_average": [
-        0.13,
-        0.03,
-        0.01
+        0.0,
+        0.0,
+        0.0
       ],
-      "temperature_c": 56.9,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 60.8,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m347",
@@ -133,14 +117,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 58 minutes",
+      "uptime": "up 6 days, 8 hours, 59 minutes",
       "load_average": [
-        0.0,
-        0.0,
+        0.01,
+        0.02,
         0.0
       ],
-      "temperature_c": 54.0,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 61.3,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m348",
@@ -148,14 +132,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 53 minutes",
+      "uptime": "up 6 days, 8 hours, 53 minutes",
       "load_average": [
         0.0,
         0.0,
         0.0
       ],
-      "temperature_c": 53.5,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 58.4,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m349",
@@ -163,14 +147,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 46 minutes",
+      "uptime": "up 6 days, 8 hours, 46 minutes",
       "load_average": [
-        0.08,
-        0.02,
-        0.01
+        0.0,
+        0.0,
+        0.0
       ],
-      "temperature_c": 55.0,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 60.8,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m353",
@@ -178,14 +162,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 40 minutes",
+      "uptime": "up 6 days, 8 hours, 40 minutes",
       "load_average": [
-        0.0,
-        0.0,
-        0.0
+        0.08,
+        0.02,
+        0.01
       ],
-      "temperature_c": 57.4,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 63.3,
+      "last_seen": "2026-12-18T13:26:45Z"
     },
     {
       "id": "m355",
@@ -193,14 +177,14 @@
       "status": "healthy",
       "os_version": "Debian GNU/Linux 13 (trixie)",
       "kernel": "6.18.65+rpt-rpi-v8",
-      "uptime": "up 6 days, 6 hours, 34 minutes",
+      "uptime": "up 6 days, 8 hours, 34 minutes",
       "load_average": [
-        0.0,
-        0.0,
+        0.03,
+        0.01,
         0.0
       ],
-      "temperature_c": 53.0,
-      "last_seen": "2026-12-18T11:26:26Z"
+      "temperature_c": 58.4,
+      "last_seen": "2026-12-18T13:26:45Z"
     }
   ]
 }
